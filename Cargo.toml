@@ -1,0 +1,18 @@
+[package]
+name = "ara1987"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1987 Family Recipe Archive - recipes with stories and scans, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1987"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1987"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
